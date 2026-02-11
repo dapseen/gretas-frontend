@@ -17,7 +17,7 @@ export const projects: ProjectStory[] = [
     title: 'Medical Supplies Reach Rural Clinic in Nigeria',
     excerpt:
       'Over 500 families now have access to essential medicines and first aid supplies thanks to your generosity.',
-    coverImage: '/public/images/projects/pexels-speakmediauganda-34222337.jpg',
+    coverImage: '/images/projects/pexels-speakmediauganda-34222337.jpg',
     publishedAt: '2024-01-15',
     slug: 'medical-supplies-nigeria',
     category: 'Healthcare',
@@ -69,7 +69,7 @@ export const projects: ProjectStory[] = [
     title: 'Back-to-School Supplies Distribution',
     excerpt:
       'Children in Kenya received notebooks, pencils, and school bags to start the new academic year.',
-    coverImage: '/public/images/projects/pexels-curtis-loy-3404897-5196015.jpg',
+    coverImage: '/images/projects/pexels-curtis-loy-3404897-5196015.jpg',
     publishedAt: '2023-12-15',
     slug: 'back-to-school-kenya',
     category: 'Education',
@@ -82,7 +82,7 @@ export const projects: ProjectStory[] = [
     title: 'First Aid Kits for Remote Villages',
     excerpt:
       'We delivered 100 first aid kits to remote villages in Nigeria, providing essential emergency care supplies.',
-    coverImage: '/public/images/projects/pexels-lagosfoodbank-9090747.jpg',
+    coverImage: '/images/projects/pexels-lagosfoodbank-9090747.jpg',
     publishedAt: '2023-12-10',
     slug: 'first-aid-kits',
     category: 'Healthcare',
